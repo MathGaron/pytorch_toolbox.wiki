@@ -1,7 +1,5 @@
 # pytorch_toolbox documentation
 
-pytorch_toolbox is a small and simple package intended to minimize the boilerplate code needed for doing research with pytorch. The wiki intend to document the various features implemented.
-
 ## The Basics
 The base usage of pytorch_toolbox is to provide minimalist code to run deep neural network training experiments. To do so, one must **instantiate a Network** architecture, define **how the data is loaded**, and **interact** with the training process. Usually, the user will have to define the main script that will instantiate those three aspects.
 The following pseudocode list the main file structure:
